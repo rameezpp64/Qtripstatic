@@ -1,0 +1,51 @@
+body {
+    background: #fff;
+  }
+  
+  /* Navbar: white, black links */
+  .navbar {
+    background: #fff;
+  }
+  .navbar .nav-link,
+  .navbar-brand {
+    color: #000;
+  }
+  .navbar .menu-item{
+    color: #fff;
+  }
+  
+  /* Hero: dark navy fading to teal, like the night-city photo */
+  .hero-image {
+    min-height: 60vh;
+    color: #fff;
+    background:
+      linear-gradient(rgba(0, 0, 0, .35), rgba(0, 0, 0, .35)),
+      url("../assets/hero_image.jpg") center / cover no-repeat,
+      linear-gradient(90deg, #1b1747 0%, #0b3a4a 50%, #1f9a8a 100%);
+  }
+  .hero-input {
+    background: #fff;
+    color: #000;
+    width: min(100%, 48rem);
+  }
+  
+  /* City cards: white text over a dark fade */
+  .city-card {
+    color: #fff;
+  }
+  .tile .card-img {
+    transition: transform 0.4s ease, filter 0.4s ease;
+  }
+  
+  .tile:hover .card-img {
+    transform: scale(1.1);
+    filter: brightness(0.7);
+  }
+
+  #data .card-img {
+    transition: filter 0.3s ease;
+  }
+  
+  #data .card-img:hover {
+    filter: brightness(0.7);
+  }
